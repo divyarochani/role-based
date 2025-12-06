@@ -10,7 +10,7 @@ const classRoute = require("./routes/classRoute")
 const courseRoute = require("./routes/courseRoute")
 const batchRoute = require("./routes/batchRoute")
 
-mongoose.connect("mongodb+srv://udawat:1234@udawat.1cdje.mongodb.net/role-based");
+mongoose.connect("mongodb://localhost:27017/role-based");
 const app = express()
 
 
@@ -27,10 +27,14 @@ app.use(express.json())
 app.use("/super-admin",superAdminRoutes)
 app.use("/clients",clientsRoute)
 app.use("/users",userRoute)
+console.log("✅ /users route mounted");
 app.use("/classes",classRoute)
 app.use("/courses",courseRoute)
 app.use("/batches",batchRoute)
 
+app.get("/test", (req, res) => {
+  res.send("User route is working");
+});
 
 app.listen(PORT,()=>{
     console.log(`Server is running on this port - ${PORT}`)

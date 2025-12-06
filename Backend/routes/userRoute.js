@@ -11,4 +11,8 @@ router.post("/login",userLogin)
 router.post("/otp/:id",auth,otpGenerate)
 router.put("/forget",auth,forget)
 
+router.get("/test", (req, res) => {
+  res.send("User route is working");
+});
+
 module.exports = router

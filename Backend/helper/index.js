@@ -42,13 +42,13 @@ exports.sendMail = async (mailSentTo, subjectBody, textBody, htmlBody) => {
   const transporter = nodemailer.createTransport({
     host: "smtp.gmail.com",
     auth: {
-      user: "udawatsudarshansingh@gmail.com",
-      pass: "qqyz dabh pshe ktrc",
+      user: "divyarochani01@gmail.com",
+      pass: "yiiw hezf fsnm djah",
     },
   });
 
   const info = await transporter.sendMail({
-    from: "udawatsudarshansingh@gmail.com",
+    from: "divyarochani01@gmail.com",
     to: mailSentTo,
     subject: subjectBody,
     text: textBody,

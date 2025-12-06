@@ -65,7 +65,7 @@ const ForgetPassword = () => {
 
       toast.success(response.data.message || "Password changed successfully");
       alert("Password changed successfully");
-      navigate("/clients/users")
+      navigate("/client/users")
     } catch (error) {
       console.error("❌ Error in reset password", error);
       toast.error(
